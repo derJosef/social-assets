@@ -1,0 +1,111 @@
+{
+  "started_at": "2026-11-29T15:24:10.770126+00:00",
+  "mode": "drafts",
+  "state": "blocked",
+  "steps": {
+    "brief": {
+      "status": "PASS",
+      "detail": ""
+    },
+    "primary_source_fetch": {
+      "status": "PASS",
+      "detail": "3 Quellen"
+    },
+    "time_studies": {
+      "status": "PASS",
+      "detail": "6 Studien"
+    },
+    "editorial_input_and_structure": {
+      "status": "PASS",
+      "detail": "Bereits redaktionell erstellte Textvorlage"
+    },
+    "autonomous_model_generation": {
+      "status": "NOT_RUN",
+      "detail": "Kein Modellaufruf – alternative Eingabe"
+    },
+    "blocker": {
+      "status": "BLOCKED",
+      "detail": "ValueError: Keine bloessen Asset-/Plattformlinks als Recherchequellen"
+    }
+  },
+  "campaign": "2026-11-29-mcp-a2a-zwei-verbindungen-04",
+  "finished_at": "2026-11-29T15:24:19.627886+00:00",
+  "action_steps": {
+    "checkout": {
+      "status": "PASS",
+      "tool": "actions/checkout@v5"
+    },
+    "setup": {
+      "status": "PASS",
+      "tool": "actions/setup-python@v6"
+    },
+    "deps": {
+      "status": "PASS",
+      "tool": "pip install"
+    },
+    "offline": {
+      "status": "PASS",
+      "tool": "python3 -m unittest"
+    },
+    "request": {
+      "status": "PASS",
+      "tool": "brief intake and git diff"
+    },
+    "guard": {
+      "status": "PASS",
+      "tool": "production_activation_guard.py"
+    },
+    "collision": {
+      "status": "PASS",
+      "tool": "git ls-remote"
+    },
+    "image_import": {
+      "status": "PASS",
+      "tool": "chatgpt_image_import.py"
+    },
+    "preflight": {
+      "status": "PASS",
+      "tool": "prepared_brief_preflight.py"
+    },
+    "reservations": {
+      "status": "PASS",
+      "tool": "git fetch / campaign_reservations.py"
+    },
+    "font": {
+      "status": "PASS",
+      "tool": "curl / sha256sum"
+    },
+    "build": {
+      "status": "FAIL",
+      "tool": "social_orchestrator.py"
+    },
+    "freeze": {
+      "status": "NOT_RUN",
+      "tool": "git commit / git push"
+    },
+    "send": {
+      "status": "NOT_RUN",
+      "tool": "buffer_draft.py"
+    },
+    "readback": {
+      "status": "NOT_RUN",
+      "tool": "orchestrator_verify_buffer.py"
+    }
+  },
+  "action_errors": [
+    {
+      "step": "build",
+      "tool": "social_orchestrator.py",
+      "kind": "step_failure",
+      "summary": "See protected/masked Actions step log",
+      "log_url": "https://github.com/derJosef/social-assets/actions/runs/46278088304"
+    }
+  ],
+  "github_run_id": "46278088304",
+  "github_run_url": "https://github.com/derJosef/social-assets/actions/runs/46278088304",
+  "job_status": "failure",
+  "job_status_at_receipt": "failure",
+  "receipt_at": "2026-11-29T15:24:19.785232+00:00",
+  "receipt_state": "WRITE_PENDING",
+  "resume_safety": "INSPECT_BEFORE_RESTART"
+}
