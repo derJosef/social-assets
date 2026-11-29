@@ -1,0 +1,14 @@
+{
+  "format_version": 2,
+  "target": "facebook",
+  "text": "Ein KI-Agent soll einen Auftrag vorbereiten. Die Lagerdaten kann er selbst abfragen. Für die technische Prüfung braucht er aber Hilfe von einem anderen Spezialisten. Wie verbindet man beides?\n\nIn der KI-Welt gibt es dafür zwei unterschiedliche Standards:\n\n🔹 MCP: Der Agent greift auf ein Werkzeug zu, zum Beispiel auf eine Datenbank, eine Datei oder eine Kalenderfunktion.\n🔹 A2A: Zwei eigenständige KI-Agenten sprechen miteinander und können sich Aufgaben übergeben.\n\nBeispiel aus einem kleinen Unternehmen:\nEin Agent prüft die Auftragsunterlagen mit seinen verfügbaren Werkzeugen. Für eine spezielle Rückfrage übergibt er den Vorgang an einen zweiten Agenten. Dieser meldet das Ergebnis zurück. So lässt sich ein größerer Ablauf in nachvollziehbare Zuständigkeiten aufteilen.\n\nDas bedeutet nicht, dass die Technik automatisch sicher ist. Zugriffsrechte, Protokollierung und die Freigabe einer Bestellung müssen weiterhin klar geregelt sein.\n\nDie Unterschiede, ein Praxisbeispiel und eine kurze Checkliste stehen im TechniKInside-Artikel:\nhttps://pauderer.de/technikinside/mcp-a2a-ki-agenten-verbindungen/\n\nWas würdest du zuerst automatisieren – die Abfrage vorhandener Daten oder die Abstimmung zwischen zwei Arbeitsbereichen?\n\nQuellen: Google Developers (18.03.2026), A2A-Projekt (2026).\nhttps://developers.googleblog.com/developers-guide-to-ai-agent-protocols/\nhttps://github.com/a2aproject/A2A/blob/main/docs/topics/a2a-and-mcp.md\n\n#AIAgentBuilder #KIAutomatisierung #MCP #A2A",
+  "media": {
+    "type": "images",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/derJosef/social-assets/ff50a39eaa8dab502a489ba972763720ed41f4c6/media/images/2026-11-29-mcp-a2a-zwei-verbindungen-05-branded.png",
+        "alt_text": "Technische Darstellung zum Thema MCP vs. A2A: Werkzeuge und Datenquellen mit MCP anbinden, eigenständige KI-Agenten über A2A zusammenarbeiten lassen. Verständliches B2B-Angebotsbeispiel mit klaren B; Original-Pauderer-Logo unten rechts."
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "format_version": 2,
+  "target": "instagram",
+  "text": "EIN WERKZEUG IST NOCH KEIN ZWEITER AGENT.\n\nStell dir vor, ein KI-Agent soll Angebote vorbereiten. Er liest dafür Lagerdaten. Wenn eine technische Rückfrage auftaucht, braucht er die Einschätzung eines eigenständigen Spezialisten.\n\nZwei Aufgaben. Zwei Arten der Verbindung:\n\n🔧 MCP: Der KI-Agent nutzt ein Werkzeug oder eine Datenquelle.\n\n🤝 A2A: Zwei eigenständige KI-Agenten stimmen sich ab, übergeben Aufgaben und tauschen Ergebnisse aus.\n\nBeides kann in einem Prozess zusammenwirken. Das eine ersetzt das andere nicht.\n\nFür deinen Betrieb ist aber noch etwas wichtiger als die Abkürzungen:\n\n1️⃣ Wer darf welche Kundendaten lesen?\n2️⃣ Wer darf etwas ändern oder auslösen?\n3️⃣ Wer kontrolliert das Ergebnis und gibt kritische Schritte frei?\n\nEin Protokoll ersetzt keine Berechtigung und keine menschliche Entscheidung.\n\nDer ausführliche TechniKInside-Artikel „MCP und A2A: Zwei Verbindungen für KI-Agenten“ erklärt den Unterschied mit einem einfachen Unternehmensbeispiel.\n\nArtikeladresse zum Kopieren:\nhttps://pauderer.de/technikinside/mcp-a2a-ki-agenten-verbindungen/\n\nWofür würdest du einen zweiten KI-Agenten einsetzen?\n\nQuellen: Google Developers, 18.03.2026; A2A-Projekt, 2026.\nhttps://developers.googleblog.com/developers-guide-to-ai-agent-protocols/\nhttps://github.com/a2aproject/A2A/blob/main/docs/topics/a2a-and-mcp.md\n\n#AIAgentBuilder #KIAgenten #MCP #A2A",
+  "media": {
+    "type": "images",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/derJosef/social-assets/ff50a39eaa8dab502a489ba972763720ed41f4c6/media/images/2026-11-29-mcp-a2a-zwei-verbindungen-05-branded.png",
+        "alt_text": "Technische Darstellung zum Thema MCP vs. A2A: Werkzeuge und Datenquellen mit MCP anbinden, eigenständige KI-Agenten über A2A zusammenarbeiten lassen. Verständliches B2B-Angebotsbeispiel mit klaren B; Original-Pauderer-Logo unten rechts."
+      }
+    ]
+  }
+}

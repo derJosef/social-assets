@@ -1,0 +1,14 @@
+{
+  "format_version": 2,
+  "target": "linkedin",
+  "text": "Was ist der Unterschied zwischen einem KI-Agenten, der Daten liest, und zwei KI-Agenten, die zusammenarbeiten?\n\nStell dir einen Angebotsprozess vor: Ein Agent liest Stücklisten und Lagerbestände. Danach soll er mit einem spezialisierten Agenten eines anderen Teams technische Rückfragen klären.\n\nDas sind zwei verschiedene Verbindungen:\n\n1. MCP (Model Context Protocol) beschreibt, wie eine KI-Anwendung Werkzeuge und Datenquellen nutzt – etwa eine Datenbank oder ein Dokumentensystem.\n2. A2A (Agent2Agent) ermöglicht die Zusammenarbeit eigenständiger Agenten. Sie können sich Aufgaben übergeben, Informationen austauschen und den Bearbeitungsstand koordinieren.\n\nDie Protokolle sind keine Konkurrenten. Sie können sich ergänzen: Jeder Agent nutzt seine eigenen Werkzeuge, während A2A die Zusammenarbeit zwischen den Agenten ermöglicht.\n\nWichtig für Unternehmen: Weder MCP noch A2A geben automatisch die richtigen Zugriffsrechte vor. Wer darf Kundendaten sehen? Wer darf etwas bestellen? Wer gibt verbindliche Schritte frei? Diese Grenzen müssen unabhängig von der Verbindungstechnik festgelegt und geprüft werden.\n\nIm neuen TechniKInside-Artikel zeige ich das an einem verständlichen Ablauf:\nhttps://pauderer.de/technikinside/mcp-a2a-ki-agenten-verbindungen/\n\nWo endet bei deinen Prozessen ein Werkzeugaufruf – und wo beginnt die Arbeit eines anderen Teams oder Agenten?\n\nQuellen:\nMCP-Spezifikation, 28.07.2026: https://modelcontextprotocol.io/specification/2026-07-28/architecture\nGoogle Developers, 18.03.2026: https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/\n\n#AIAgentBuilder #KIAgenten #MCP #Automatisierung",
+  "media": {
+    "type": "images",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/derJosef/social-assets/ff50a39eaa8dab502a489ba972763720ed41f4c6/media/images/2026-11-29-mcp-a2a-zwei-verbindungen-05-branded.png",
+        "alt_text": "Technische Darstellung zum Thema MCP vs. A2A: Werkzeuge und Datenquellen mit MCP anbinden, eigenständige KI-Agenten über A2A zusammenarbeiten lassen. Verständliches B2B-Angebotsbeispiel mit klaren B; Original-Pauderer-Logo unten rechts."
+      }
+    ]
+  }
+}

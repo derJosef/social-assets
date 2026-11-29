@@ -1,0 +1,71 @@
+{
+  "format_version": 1,
+  "brand": "ai-agent-builder",
+  "campaign_id": "2026-11-29-mcp-a2a-zwei-verbindungen-05",
+  "checked_at": "2026-11-29",
+  "sources": [
+    {
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture",
+      "published_at": "2026-07-28",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "url": "https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/",
+      "published_at": "2026-03-18",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "url": "https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents",
+      "published_at": "2025-06-23",
+      "checked_at": "2026-11-29"
+    }
+  ],
+  "checks": {
+    "novelty": true,
+    "claims_with_sources": true,
+    "language_and_cta": true,
+    "six_hats": true,
+    "privacy_and_rights": true,
+    "brand_image": true,
+    "posting_time_research": true
+  },
+  "image": {
+    "final": "media/images/2026-11-29-mcp-a2a-zwei-verbindungen-05-branded.png",
+    "base": "media/source-images/2026-11-29-mcp-a2a-zwei-verbindungen-05-base.png",
+    "sha256": "2c820f8ca6100d5f805f8643c953bc9853f01ca3742386a90438de52b06bd378",
+    "layout": "headline",
+    "review_spec": "visual-reviews/2026-11-29-mcp-a2a-zwei-verbindungen-05.json",
+    "source_sha256": "56417f9b7ba21e47586ec722413db2fe155c588bdac0a828d85c780c167ecb42",
+    "ai_disclosure": {
+      "required": false,
+      "text": null,
+      "pixel_verified": false
+    },
+    "heading_corner": "top-left",
+    "heading_box": [
+      53,
+      86,
+      605,
+      151
+    ]
+  },
+  "posts": {
+    "linkedin": "ready-for-buffer/auto-2026-11-29-mcp-a2a-zwei-verbindungen-05-linkedin.json",
+    "facebook": "ready-for-buffer/auto-2026-11-29-mcp-a2a-zwei-verbindungen-05-facebook.json",
+    "instagram": "ready-for-buffer/auto-2026-11-29-mcp-a2a-zwei-verbindungen-05-instagram.json"
+  },
+  "posting_times": {
+    "linkedin": {
+      "local": "2026-12-09T16:00:00+01:00",
+      "utc": "2026-12-09T15:00:00Z"
+    },
+    "facebook": {
+      "local": "2026-12-10T09:00:00+01:00",
+      "utc": "2026-12-10T08:00:00Z"
+    },
+    "instagram": {
+      "local": "2026-12-09T18:00:00+01:00",
+      "utc": "2026-12-09T17:00:00Z"
+    }
+  }
+}
