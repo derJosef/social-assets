@@ -2,7 +2,7 @@
   "draft_file": "ready-for-buffer/auto-2026-11-29-mcp-a2a-zwei-verbindungen-05-facebook.json",
   "target": "facebook",
   "draft_sha256": "796e30e802bbf13b90a5b64dd1e5db4e78474871442aac2a8e6223205d0eaa20",
-  "state": "pending_manual_reconciliation_on_failure",
+  "state": "created_requires_independent_check",
   "github_run_id": "46278857764",
   "due_at_utc": "2026-12-10T08:00:00Z",
   "channel_id": "6ac781e46a5c39ccb64fe01c",
@@ -10,5 +10,6 @@
     "campaign": "2026-11-29-mcp-a2a-zwei-verbindungen-05",
     "quality_gate": "passed",
     "image_sha256": "2c820f8ca6100d5f805f8643c953bc9853f01ca3742386a90438de52b06bd378"
-  }
+  },
+  "buffer_post_id": "6b0c459a7409e3e8628b394d"
 }
