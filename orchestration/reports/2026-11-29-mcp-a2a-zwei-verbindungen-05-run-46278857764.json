@@ -1,0 +1,172 @@
+{
+  "started_at": "2026-11-29T15:32:16.788766+00:00",
+  "mode": "drafts",
+  "state": "buffer_drafts_verified",
+  "steps": {
+    "brief": {
+      "status": "PASS",
+      "detail": ""
+    },
+    "primary_source_fetch": {
+      "status": "PASS",
+      "detail": "3 Quellen"
+    },
+    "time_studies": {
+      "status": "PASS",
+      "detail": "6 Studien"
+    },
+    "editorial_input_and_structure": {
+      "status": "PASS",
+      "detail": "Bereits redaktionell erstellte Textvorlage"
+    },
+    "autonomous_model_generation": {
+      "status": "NOT_RUN",
+      "detail": "Kein Modellaufruf – alternative Eingabe"
+    },
+    "brand_image_and_campaign_gate": {
+      "status": "PASS",
+      "detail": ""
+    }
+  },
+  "campaign": "2026-11-29-mcp-a2a-zwei-verbindungen-05",
+  "files": {
+    "base": "media/source-images/2026-11-29-mcp-a2a-zwei-verbindungen-05-base.png",
+    "final": "media/images/2026-11-29-mcp-a2a-zwei-verbindungen-05-branded.png",
+    "receipt": "artwork-receipts/2026-11-29-mcp-a2a-zwei-verbindungen-05.json",
+    "manifest": "campaign-manifests/2026-11-29-mcp-a2a-zwei-verbindungen-05.json",
+    "plan": "drafts/2026-11-29-mcp-a2a-zwei-verbindungen-05-plan.md",
+    "posts": [
+      "ready-for-buffer/auto-2026-11-29-mcp-a2a-zwei-verbindungen-05-linkedin.json",
+      "ready-for-buffer/auto-2026-11-29-mcp-a2a-zwei-verbindungen-05-facebook.json",
+      "ready-for-buffer/auto-2026-11-29-mcp-a2a-zwei-verbindungen-05-instagram.json"
+    ]
+  },
+  "finished_at": "2026-11-29T15:32:24.130047+00:00",
+  "buffer_verification": {
+    "status": "PASS",
+    "checked_at": "2026-11-29T15:32:52.902953+00:00",
+    "posts": {
+      "linkedin": {
+        "post_id": "6b0c45943e3c740122c22f3a",
+        "channel_id": "6aac167eea19ca0bde6ada5b",
+        "service": "linkedin",
+        "status": "draft",
+        "dueAt": "2026-12-09T15:00:00Z",
+        "scheduled_local": "2026-12-09T16:00:00+01:00",
+        "text": "Was ist der Unterschied zwischen einem KI-Agenten, der Daten liest, und zwei KI-Agenten, die zusammenarbeiten?\n\nStell dir einen Angebotsprozess vor: Ein Agent liest Stücklisten und Lagerbestände. Danach soll er mit einem spezialisierten Agenten eines anderen Teams technische Rückfragen klären.\n\nDas sind zwei verschiedene Verbindungen:\n\n1. MCP (Model Context Protocol) beschreibt, wie eine KI-Anwendung Werkzeuge und Datenquellen nutzt – etwa eine Datenbank oder ein Dokumentensystem.\n2. A2A (Agent2Agent) ermöglicht die Zusammenarbeit eigenständiger Agenten. Sie können sich Aufgaben übergeben, Informationen austauschen und den Bearbeitungsstand koordinieren.\n\nDie Protokolle sind keine Konkurrenten. Sie können sich ergänzen: Jeder Agent nutzt seine eigenen Werkzeuge, während A2A die Zusammenarbeit zwischen den Agenten ermöglicht.\n\nWichtig für Unternehmen: Weder MCP noch A2A geben automatisch die richtigen Zugriffsrechte vor. Wer darf Kundendaten sehen? Wer darf etwas bestellen? Wer gibt verbindliche Schritte frei? Diese Grenzen müssen unabhängig von der Verbindungstechnik festgelegt und geprüft werden.\n\nIm neuen TechniKInside-Artikel zeige ich das an einem verständlichen Ablauf:\nhttps://pauderer.de/technikinside/mcp-a2a-ki-agenten-verbindungen/\n\nWo endet bei deinen Prozessen ein Werkzeugaufruf – und wo beginnt die Arbeit eines anderen Teams oder Agenten?\n\nQuellen:\nMCP-Spezifikation, 28.07.2026: https://modelcontextprotocol.io/specification/2026-07-28/architecture\nGoogle Developers, 18.03.2026: https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/\n\n#AIAgentBuilder #KIAgenten #MCP #Automatisierung",
+        "review_image_url": "https://raw.githubusercontent.com/derJosef/social-assets/ff50a39eaa8dab502a489ba972763720ed41f4c6/media/images/2026-11-29-mcp-a2a-zwei-verbindungen-05-branded.png",
+        "buffer_asset_url": "https://raw.githubusercontent.com/derJosef/social-assets/ff50a39eaa8dab502a489ba972763720ed41f4c6/media/images/2026-11-29-mcp-a2a-zwei-verbindungen-05-branded.png",
+        "image_attached_in_buffer": true,
+        "buffer_dashboard_url": "https://publish.buffer.com",
+        "buffer_link_kind": "official_dashboard_not_direct_post",
+        "buffer_direct_post_url": null,
+        "editorial_approval": "pending_after_draft",
+        "published": false
+      },
+      "facebook": {
+        "post_id": "6b0c459a7409e3e8628b394d",
+        "channel_id": "6ac781e46a5c39ccb64fe01c",
+        "service": "facebook",
+        "status": "draft",
+        "dueAt": "2026-12-10T08:00:00Z",
+        "scheduled_local": "2026-12-10T09:00:00+01:00",
+        "text": "Ein KI-Agent soll einen Auftrag vorbereiten. Die Lagerdaten kann er selbst abfragen. Für die technische Prüfung braucht er aber Hilfe von einem anderen Spezialisten. Wie verbindet man beides?\n\nIn der KI-Welt gibt es dafür zwei unterschiedliche Standards:\n\n🔹 MCP: Der Agent greift auf ein Werkzeug zu, zum Beispiel auf eine Datenbank, eine Datei oder eine Kalenderfunktion.\n🔹 A2A: Zwei eigenständige KI-Agenten sprechen miteinander und können sich Aufgaben übergeben.\n\nBeispiel aus einem kleinen Unternehmen:\nEin Agent prüft die Auftragsunterlagen mit seinen verfügbaren Werkzeugen. Für eine spezielle Rückfrage übergibt er den Vorgang an einen zweiten Agenten. Dieser meldet das Ergebnis zurück. So lässt sich ein größerer Ablauf in nachvollziehbare Zuständigkeiten aufteilen.\n\nDas bedeutet nicht, dass die Technik automatisch sicher ist. Zugriffsrechte, Protokollierung und die Freigabe einer Bestellung müssen weiterhin klar geregelt sein.\n\nDie Unterschiede, ein Praxisbeispiel und eine kurze Checkliste stehen im TechniKInside-Artikel:\nhttps://pauderer.de/technikinside/mcp-a2a-ki-agenten-verbindungen/\n\nWas würdest du zuerst automatisieren – die Abfrage vorhandener Daten oder die Abstimmung zwischen zwei Arbeitsbereichen?\n\nQuellen: Google Developers (18.03.2026), A2A-Projekt (2026).\nhttps://developers.googleblog.com/developers-guide-to-ai-agent-protocols/\nhttps://github.com/a2aproject/A2A/blob/main/docs/topics/a2a-and-mcp.md\n\n#AIAgentBuilder #KIAutomatisierung #MCP #A2A",
+        "review_image_url": "https://raw.githubusercontent.com/derJosef/social-assets/ff50a39eaa8dab502a489ba972763720ed41f4c6/media/images/2026-11-29-mcp-a2a-zwei-verbindungen-05-branded.png",
+        "buffer_asset_url": "https://raw.githubusercontent.com/derJosef/social-assets/ff50a39eaa8dab502a489ba972763720ed41f4c6/media/images/2026-11-29-mcp-a2a-zwei-verbindungen-05-branded.png",
+        "image_attached_in_buffer": true,
+        "buffer_dashboard_url": "https://publish.buffer.com",
+        "buffer_link_kind": "official_dashboard_not_direct_post",
+        "buffer_direct_post_url": null,
+        "editorial_approval": "pending_after_draft",
+        "published": false
+      },
+      "instagram": {
+        "post_id": "6b0c459ff3fb620256436c02",
+        "channel_id": "6ac79a686a5c39ccb650f94b",
+        "service": "instagram",
+        "status": "draft",
+        "dueAt": "2026-12-09T17:00:00Z",
+        "scheduled_local": "2026-12-09T18:00:00+01:00",
+        "text": "EIN WERKZEUG IST NOCH KEIN ZWEITER AGENT.\n\nStell dir vor, ein KI-Agent soll Angebote vorbereiten. Er liest dafür Lagerdaten. Wenn eine technische Rückfrage auftaucht, braucht er die Einschätzung eines eigenständigen Spezialisten.\n\nZwei Aufgaben. Zwei Arten der Verbindung:\n\n🔧 MCP: Der KI-Agent nutzt ein Werkzeug oder eine Datenquelle.\n\n🤝 A2A: Zwei eigenständige KI-Agenten stimmen sich ab, übergeben Aufgaben und tauschen Ergebnisse aus.\n\nBeides kann in einem Prozess zusammenwirken. Das eine ersetzt das andere nicht.\n\nFür deinen Betrieb ist aber noch etwas wichtiger als die Abkürzungen:\n\n1️⃣ Wer darf welche Kundendaten lesen?\n2️⃣ Wer darf etwas ändern oder auslösen?\n3️⃣ Wer kontrolliert das Ergebnis und gibt kritische Schritte frei?\n\nEin Protokoll ersetzt keine Berechtigung und keine menschliche Entscheidung.\n\nDer ausführliche TechniKInside-Artikel „MCP und A2A: Zwei Verbindungen für KI-Agenten“ erklärt den Unterschied mit einem einfachen Unternehmensbeispiel.\n\nArtikeladresse zum Kopieren:\nhttps://pauderer.de/technikinside/mcp-a2a-ki-agenten-verbindungen/\n\nWofür würdest du einen zweiten KI-Agenten einsetzen?\n\nQuellen: Google Developers, 18.03.2026; A2A-Projekt, 2026.\nhttps://developers.googleblog.com/developers-guide-to-ai-agent-protocols/\nhttps://github.com/a2aproject/A2A/blob/main/docs/topics/a2a-and-mcp.md\n\n#AIAgentBuilder #KIAgenten #MCP #A2A",
+        "review_image_url": "https://raw.githubusercontent.com/derJosef/social-assets/ff50a39eaa8dab502a489ba972763720ed41f4c6/media/images/2026-11-29-mcp-a2a-zwei-verbindungen-05-branded.png",
+        "buffer_asset_url": "https://raw.githubusercontent.com/derJosef/social-assets/ff50a39eaa8dab502a489ba972763720ed41f4c6/media/images/2026-11-29-mcp-a2a-zwei-verbindungen-05-branded.png",
+        "image_attached_in_buffer": true,
+        "buffer_dashboard_url": "https://publish.buffer.com",
+        "buffer_link_kind": "official_dashboard_not_direct_post",
+        "buffer_direct_post_url": null,
+        "editorial_approval": "pending_after_draft",
+        "published": false
+      }
+    }
+  },
+  "action_steps": {
+    "checkout": {
+      "status": "PASS",
+      "tool": "actions/checkout@v5"
+    },
+    "setup": {
+      "status": "PASS",
+      "tool": "actions/setup-python@v6"
+    },
+    "deps": {
+      "status": "PASS",
+      "tool": "pip install"
+    },
+    "offline": {
+      "status": "PASS",
+      "tool": "python3 -m unittest"
+    },
+    "request": {
+      "status": "PASS",
+      "tool": "brief intake and git diff"
+    },
+    "guard": {
+      "status": "PASS",
+      "tool": "production_activation_guard.py"
+    },
+    "collision": {
+      "status": "PASS",
+      "tool": "git ls-remote"
+    },
+    "image_import": {
+      "status": "PASS",
+      "tool": "chatgpt_image_import.py"
+    },
+    "preflight": {
+      "status": "PASS",
+      "tool": "prepared_brief_preflight.py"
+    },
+    "reservations": {
+      "status": "PASS",
+      "tool": "git fetch / campaign_reservations.py"
+    },
+    "font": {
+      "status": "PASS",
+      "tool": "curl / sha256sum"
+    },
+    "build": {
+      "status": "PASS",
+      "tool": "social_orchestrator.py"
+    },
+    "freeze": {
+      "status": "PASS",
+      "tool": "git commit / git push"
+    },
+    "send": {
+      "status": "PASS",
+      "tool": "buffer_draft.py"
+    },
+    "readback": {
+      "status": "PASS",
+      "tool": "orchestrator_verify_buffer.py"
+    }
+  },
+  "action_errors": [],
+  "github_run_id": "46278857764",
+  "github_run_url": "https://github.com/derJosef/social-assets/actions/runs/46278857764",
+  "job_status": "success",
+  "job_status_at_receipt": "success",
+  "receipt_at": "2026-11-29T15:32:53.012871+00:00",
+  "receipt_state": "WRITE_PENDING",
+  "resume_safety": "FINAL_ACTIONS_CONFIRMATION_REQUIRED"
+}
