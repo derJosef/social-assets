@@ -1,0 +1,22 @@
+{
+  "format_version": 1,
+  "brand": "ai-agent-builder",
+  "source": "media/source-images/2026-11-29-mcp-a2a-source.png",
+  "source_sha256": "56417f9b7ba21e47586ec722413db2fe155c588bdac0a828d85c780c167ecb42",
+  "layout": "headline",
+  "heading": "MCP ODER A2A?",
+  "visual_review": {
+    "no_people": true,
+    "no_robot": true,
+    "no_foreign_logo": true,
+    "no_generated_text": true,
+    "plausible_details": true,
+    "matches_topic": true,
+    "heading_and_logo_space": true
+  },
+  "review_evidence": "ChatGPT Sichtprüfung am 29.11.2026: generiertes realistisches B2B-Bild eines technischen Arbeitsprozesses, lokale Werkzeugsymbole auf Transparenzscheibe und separate Werkstatt-/Teamzone hinter Glas; kein lesbarer generierter Text, keine Person/Roboter/Fremdmarke. Bild mit symmetrischem 1-Pixel-Crop auf 1120x1400, 4:5, Original 1122x1402. Oberer linker Bereich frei für die deterministisch ergänzte Überschrift, unterer rechter Bereich für bytegenaues Original-Logo. Konzeptillustration, kein reales Produkt. Manuelle Sichtprüfung durch ChatGPT nur für Draft-Produktion; keine Freigabe durch Josef. Unverändertes identisches Quell-PNG wird für den technischen Wiederanlauf 02 verwendet; SHA256 unverändert.",
+  "chatgpt_review": {
+    "kind": "chatgpt_visual_inspection_draft_only",
+    "source_sha256": "56417f9b7ba21e47586ec722413db2fe155c588bdac0a828d85c780c167ecb42"
+  }
+}
