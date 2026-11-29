@@ -46,6 +46,49 @@ def checked_manifest(raw: bytes, campaign: str) -> None:
             raise ValueError("Zeitzone der historischen Kampagne passt nicht")
 
 
+def is_merged_preparation_branch(root: Path, ref: str, campaign: str) -> bool:
+    """Recognize a merged, manifest-free editorial input branch, not an output.
+
+    Previously the brief PR used the reserved automation/campaign/ prefix.
+    Ignore only that *already merged* input: its brief and visual review must
+    be byte-identical on origin/main, and no campaign output file may exist.
+    Any ambiguous or genuinely partial output branch still stops the run.
+    """
+    main_ref = "refs/remotes/origin/main"
+    check = subprocess.run(
+        ["git", "merge-base", "--is-ancestor", ref, main_ref],
+        cwd=root, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+        check=False,
+    )
+    if check.returncode != 0:
+        return False
+    for path in (
+        f"orchestration/briefs/{campaign}.json",
+        f"visual-reviews/{campaign}.json",
+    ):
+        try:
+            if git_bytes(root, "show", f"{ref}:{path}") != git_bytes(
+                root, "show", f"{main_ref}:{path}"
+            ):
+                return False
+        except subprocess.CalledProcessError:
+            return False
+    output_paths = [
+        f"campaign-manifests/{campaign}.json",
+        f"drafts/{campaign}-plan.md",
+        f"artwork-receipts/{campaign}.json",
+        f"media/images/{campaign}-branded.png",
+        f"media/source-images/{campaign}-base.png",
+        *(f"ready-for-buffer/auto-{campaign}-{target}.json"
+          for target in sorted(TARGETS)),
+    ]
+    try:
+        return not git_bytes(root, "ls-tree", "-r", "--name-only", ref,
+                             "--", *output_paths).strip()
+    except subprocess.CalledProcessError:
+        return False
+
+
 def import_manifests(root: Path = ROOT) -> list[str]:
     refs = git_bytes(root, "for-each-ref", "--format=%(refname)", REF_PREFIX).decode("utf-8").splitlines()
     if len(refs) > 250:
@@ -57,7 +100,12 @@ def import_manifests(root: Path = ROOT) -> list[str]:
             raise ValueError("Unzulässige Branch-ID im Reservierungsregister")
         campaign = ref[len(REF_PREFIX):]
         file = f"campaign-manifests/{campaign}.json"
-        raw = git_bytes(root, "show", f"{ref}:{file}")
+        try:
+            raw = git_bytes(root, "show", f"{ref}:{file}")
+        except subprocess.CalledProcessError as exc:
+            if is_merged_preparation_branch(root, ref, campaign):
+                continue
+            raise ValueError("Output branch without campaign manifest: inspect manually") from exc
         checked_manifest(raw, campaign)
         local = root / file
         if local.exists():
