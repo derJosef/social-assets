@@ -1,0 +1,56 @@
+{
+  "format_version": 1,
+  "brand": "ai-agent-builder",
+  "campaign_id": "2026-11-29-mcp-a2a-zwei-verbindungen-01",
+  "execution_mode": "drafts",
+  "topic": "MCP vs. A2A: Werkzeuge und Datenquellen mit MCP anbinden, eigenständige KI-Agenten über A2A zusammenarbeiten lassen. Verständliches B2B-Angebotsbeispiel mit klaren Berechtigungs- und Freigabegrenzen. Website-Artikelentwurf PR #336, geplante URL https://pauderer.de/technikinside/mcp-a2a-ki-agenten-verbindungen/",
+  "sources": [
+    {
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/architecture/index.mdx",
+      "published_at": "2026-07-28"
+    },
+    {
+      "url": "https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/",
+      "published_at": "2026-03-18"
+    },
+    {
+      "url": "https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents",
+      "published_at": "2025-06-23"
+    }
+  ],
+  "posting_sources": [
+    "https://buffer.com/resources/best-time-to-post-on-linkedin/",
+    "https://sproutsocial.com/insights/best-times-to-post-on-linkedin/",
+    "https://buffer.com/resources/best-time-to-post-on-facebook/",
+    "https://sproutsocial.com/insights/best-times-to-post-on-facebook/",
+    "https://buffer.com/resources/when-is-the-best-time-to-post-on-instagram/",
+    "https://sproutsocial.com/insights/best-times-to-post-on-instagram/"
+  ],
+  "image_review": "visual-reviews/2026-11-29-mcp-a2a-zwei-verbindungen-01.json",
+  "prepared_content": {
+    "posts": {
+      "linkedin": "Was ist der Unterschied zwischen einem KI-Agenten, der Daten liest, und zwei KI-Agenten, die zusammenarbeiten?\n\nStell dir einen Angebotsprozess vor: Ein Agent liest Stücklisten und Lagerbestände. Danach soll er mit einem spezialisierten Agenten eines anderen Teams technische Rückfragen klären.\n\nDas sind zwei verschiedene Verbindungen:\n\n1. MCP (Model Context Protocol) beschreibt, wie eine KI-Anwendung Werkzeuge und Datenquellen nutzt – etwa eine Datenbank oder ein Dokumentensystem.\n2. A2A (Agent2Agent) ermöglicht die Zusammenarbeit eigenständiger Agenten. Sie können sich Aufgaben übergeben, Informationen austauschen und den Bearbeitungsstand koordinieren.\n\nDie Protokolle sind keine Konkurrenten. Sie können sich ergänzen: Jeder Agent nutzt seine eigenen Werkzeuge, während A2A die Zusammenarbeit zwischen den Agenten ermöglicht.\n\nWichtig für Unternehmen: Weder MCP noch A2A geben automatisch die richtigen Zugriffsrechte vor. Wer darf Kundendaten sehen? Wer darf etwas bestellen? Wer gibt verbindliche Schritte frei? Diese Grenzen müssen unabhängig von der Verbindungstechnik festgelegt und geprüft werden.\n\nIm neuen TechniKInside-Artikel zeige ich das an einem verständlichen Ablauf:\nhttps://pauderer.de/technikinside/mcp-a2a-ki-agenten-verbindungen/\n\nWo endet bei deinen Prozessen ein Werkzeugaufruf – und wo beginnt die Arbeit eines anderen Teams oder Agenten?\n\nQuellen:\nMCP-Spezifikation, 28.07.2026: https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/architecture/index.mdx\nGoogle Developers, 18.03.2026: https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/\n\n#AIAgentBuilder #KIAgenten #MCP #Automatisierung",
+      "facebook": "Ein KI-Agent soll einen Auftrag vorbereiten. Die Lagerdaten kann er selbst abfragen. Für die technische Prüfung braucht er aber Hilfe von einem anderen Spezialisten. Wie verbindet man beides?\n\nIn der KI-Welt gibt es dafür zwei unterschiedliche Standards:\n\n🔹 MCP: Der Agent greift auf ein Werkzeug zu, zum Beispiel auf eine Datenbank, eine Datei oder eine Kalenderfunktion.\n🔹 A2A: Zwei eigenständige KI-Agenten sprechen miteinander und können sich Aufgaben übergeben.\n\nBeispiel aus einem kleinen Unternehmen:\nEin Agent prüft die Auftragsunterlagen mit seinen verfügbaren Werkzeugen. Für eine spezielle Rückfrage übergibt er den Vorgang an einen zweiten Agenten. Dieser meldet das Ergebnis zurück. So lässt sich ein größerer Ablauf in nachvollziehbare Zuständigkeiten aufteilen.\n\nDas bedeutet nicht, dass die Technik automatisch sicher ist. Zugriffsrechte, Protokollierung und die Freigabe einer Bestellung müssen weiterhin klar geregelt sein.\n\nDie Unterschiede, ein Praxisbeispiel und eine kurze Checkliste stehen im TechniKInside-Artikel:\nhttps://pauderer.de/technikinside/mcp-a2a-ki-agenten-verbindungen/\n\nWas würdest du zuerst automatisieren – die Abfrage vorhandener Daten oder die Abstimmung zwischen zwei Arbeitsbereichen?\n\nQuellen: Google Developers (18.03.2026), A2A-Projekt (2026).\nhttps://developers.googleblog.com/developers-guide-to-ai-agent-protocols/\nhttps://github.com/a2aproject/A2A/blob/main/docs/topics/a2a-and-mcp.md\n\n#AIAgentBuilder #KIAutomatisierung #MCP #A2A",
+      "instagram": "EIN WERKZEUG IST NOCH KEIN ZWEITER AGENT.\n\nStell dir vor, ein KI-Agent soll Angebote vorbereiten. Er liest dafür Lagerdaten. Wenn eine technische Rückfrage auftaucht, braucht er die Einschätzung eines eigenständigen Spezialisten.\n\nZwei Aufgaben. Zwei Arten der Verbindung:\n\n🔧 MCP: Der KI-Agent nutzt ein Werkzeug oder eine Datenquelle.\n\n🤝 A2A: Zwei eigenständige KI-Agenten stimmen sich ab, übergeben Aufgaben und tauschen Ergebnisse aus.\n\nBeides kann in einem Prozess zusammenwirken. Das eine ersetzt das andere nicht.\n\nFür deinen Betrieb ist aber noch etwas wichtiger als die Abkürzungen:\n\n1️⃣ Wer darf welche Kundendaten lesen?\n2️⃣ Wer darf etwas ändern oder auslösen?\n3️⃣ Wer kontrolliert das Ergebnis und gibt kritische Schritte frei?\n\nEin Protokoll ersetzt keine Berechtigung und keine menschliche Entscheidung.\n\nDer ausführliche TechniKInside-Artikel „MCP und A2A: Zwei Verbindungen für KI-Agenten“ erklärt den Unterschied mit einem einfachen Unternehmensbeispiel.\n\nArtikeladresse zum Kopieren:\nhttps://pauderer.de/technikinside/mcp-a2a-ki-agenten-verbindungen/\n\nWofür würdest du einen zweiten KI-Agenten einsetzen?\n\nQuellen: Google Developers, 18.03.2026; A2A-Projekt, 2026.\nhttps://developers.googleblog.com/developers-guide-to-ai-agent-protocols/\nhttps://github.com/a2aproject/A2A/blob/main/docs/topics/a2a-and-mcp.md\n\n#AIAgentBuilder #KIAgenten #MCP #A2A"
+    },
+    "visual": null,
+    "six_hats": {
+      "white": "MCP (Spezifikation 28.07.2026) verbindet die Host-Anwendung mit Tool-/Daten-Servern. A2A-Originaldokumentation beschreibt unabhängige Agenten, Aufgabenübergabe und Kooperation. Google Developers trennt beide im Leitfaden 18.03.2026.",
+      "red": "Abkürzungen können kleine Betriebe abschrecken; mit Lager- und Angebotsbeispiel statt Technikjargon erklären.",
+      "black": "Keines der Protokolle garantiert per se Sicherheit, Interoperabilität aller Produkte oder wirtschaftliche Einsparungen. Rechte/Freigabe separat; Instagram-Bio-Klickweg noch ungeprüft.",
+      "yellow": "Klare Grenze zwischen Werkzeugnutzung und eigenständiger Delegation erleichtert Nachvollziehbarkeit und Zuständigkeiten.",
+      "green": "Originales 4:5-B2B-Motiv zeigt zwei technisch unterschiedliche Verbindungswege ohne Roboter oder generierte Beschriftung; Originalmarke erst im bewährten Compositor.",
+      "blue": "Website-Entwurf PR #336 nicht live; drei Buffer-Posts erst nach freigegebenen Gates als datierte DRAFTS und mit Readback; Instagram-Profil-Link gesondert verifizieren. Keine automatische Veröffentlichung."
+    },
+    "risks": [
+      "Quellen vom 18.03. und 28.07.2026 sind datiert; aktuelle A2A-Originaldokumentation erläutert die Ergänzung zu MCP. Kein universelles Sicherheits- oder Kompatibilitätsversprechen.",
+      "Alle Beispiele sind fiktive KMU-Prozesse ohne Kundendaten; keine behauptete Produktintegration oder gemessene Einsparung.",
+      "Produktionsbild dient als fachliche Konzeptillustration; ist nur von ChatGPT draft-only geprüft und benötigt das unveränderte Originalmarken-Compositing vor Buffer.",
+      "Termin-Pilotstudien Stand 20.11.2026: LinkedIn/Instagram Mi 09.12.2026 um 16/18 Uhr MEZ; Facebook Do 10.12.2026 09 Uhr MEZ. Keine eigenen Analytics; Live-Buffer-Abgleich 29.11.2026: 35 sent, 6 scheduled, 0 Draft. Vor Erstellung erneut prüfen.",
+      "WEBSITE-NICHT-LIVE: TechniKInside Artikel liegt als noindex-Vorschau in https://github.com/derJosef/pauderer-de-website/pull/336 . Die spätere kanonische URL https://pauderer.de/technikinside/mcp-a2a-ki-agenten-verbindungen/ darf erst nach Josefs separater Freigabe und HTTP-200-Readback öffentlich aktiviert werden.",
+      "INSTAGRAM_QA_BLOCKER: Caption enthält die genaue Artikel-URL, aber Instagram-Caption-URLs sind nicht klickbar. Der echte Bio-/Profil-Link auf genau https://pauderer.de/technikinside/mcp-a2a-ki-agenten-verbindungen/ ist noch NICHT verifiziert. Bis dahin keine 3 Buffer-Drafts erzeugen, keinen scheinbaren Prüflink ausgeben.",
+      "Nur exakt drei zukünftige Buffer-Drafts mit saveToDraft:true, state=draft, published=false erstellen; nie publish, schedule/Queue oder shareNow. Josef prüft und aktiviert selbst.",
+      "Prüflinks für Josef: Website-Stage-URL erst nach echtem http://seppls.de/technikinside/mcp-a2a-ki-agenten-verbindungen/index.html -Readback als erreichbar ausgeben; Buffer pro Kanal echte Direktlinks nur nach Prüfung, sonst https://publish.buffer.com/ → Kanal → Drafts plus IDs und Receipt."
+    ]
+  }
+}
