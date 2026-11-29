@@ -1,0 +1,14 @@
+{
+  "draft_file": "ready-for-buffer/auto-2026-11-29-mcp-a2a-zwei-verbindungen-05-linkedin.json",
+  "target": "linkedin",
+  "draft_sha256": "9cc809d651e0ff84f684dcc0f9991984e62b43e7e1d465f154f22ecf986ac1fb",
+  "state": "pending_manual_reconciliation_on_failure",
+  "github_run_id": "46278857764",
+  "due_at_utc": "2026-12-09T15:00:00Z",
+  "channel_id": "6aac167eea19ca0bde6ada5b",
+  "campaign_quality": {
+    "campaign": "2026-11-29-mcp-a2a-zwei-verbindungen-05",
+    "quality_gate": "passed",
+    "image_sha256": "2c820f8ca6100d5f805f8643c953bc9853f01ca3742386a90438de52b06bd378"
+  }
+}
