@@ -2,7 +2,7 @@
   "draft_file": "ready-for-buffer/auto-2026-11-29-mcp-a2a-zwei-verbindungen-05-facebook.json",
   "target": "facebook",
   "draft_sha256": "796e30e802bbf13b90a5b64dd1e5db4e78474871442aac2a8e6223205d0eaa20",
-  "state": "created_requires_independent_check",
+  "state": "verified_prescheduled_draft_not_queued",
   "github_run_id": "46278857764",
   "due_at_utc": "2026-12-10T08:00:00Z",
   "channel_id": "6ac781e46a5c39ccb64fe01c",
