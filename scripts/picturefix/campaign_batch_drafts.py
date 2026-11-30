@@ -185,7 +185,8 @@ def load_campaign(manifest_path: str, commit: str, *, now: datetime | None = Non
                 "kein tatsächliches Restaurierungsergebnis" in text and
                 isinstance(alt, str) and 25 <= len(alt) <= 1000 and
                 "KI-generierte Werbeillustration" in alt and
-                "kein Restaurierungsergebnis" in alt,
+                ("kein tatsächliches Restaurierungsergebnis" in alt or
+                 "kein Restaurierungsergebnis" in alt),
                 f"KI advertising disclosure missing: {target}")
         due = timestamp(post["due_at_utc"])
         require(due > clock + timedelta(minutes=30) and
