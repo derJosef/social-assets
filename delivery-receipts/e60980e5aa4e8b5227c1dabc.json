@@ -1,0 +1,11 @@
+{
+  "state": "pending_manual_reconciliation_on_failure",
+  "campaign": "PF-04",
+  "target": "instagram",
+  "manifest_path": "picturefix/campaigns/PF-04.json",
+  "media_sha256": "fd7b087d7c0927e49fcd7765041bb9387e4334f913184f5e420f06af565bdf08",
+  "scheduled_utc": "2026-12-09T17:20:00Z",
+  "channel_id": "6aedff5ce29c69a17184054f",
+  "github_run_id": "46445028265",
+  "media_commit": "49c71ff273bebaa7d924a74136a7aad4110b8031"
+}
