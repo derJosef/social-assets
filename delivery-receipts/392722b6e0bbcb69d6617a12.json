@@ -1,5 +1,5 @@
 {
-  "state": "created_requires_independent_check",
+  "state": "verified_prescheduled_draft_not_queued_with_image",
   "campaign": "PF-04",
   "target": "facebook",
   "manifest_path": "picturefix/campaigns/PF-04.json",
@@ -8,5 +8,9 @@
   "channel_id": "6aedfe89e29c69a17183fbc0",
   "github_run_id": "46445028265",
   "media_commit": "49c71ff273bebaa7d924a74136a7aad4110b8031",
-  "buffer_post_id": "6b0d8f605a1b3028cd7682a9"
+  "buffer_post_id": "6b0d8f605a1b3028cd7682a9",
+  "buffer_status": "draft",
+  "buffer_due_at": "2026-12-09T11:15:00Z",
+  "buffer_asset_url": "https://raw.githubusercontent.com/derJosef/social-assets/49c71ff273bebaa7d924a74136a7aad4110b8031/media/images/PictureFix_PF04_Facebook_Instagram_1080x1350.png",
+  "verified_at_utc": "2026-11-30T14:59:46.176825+00:00"
 }
