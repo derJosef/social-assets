@@ -1,0 +1,11 @@
+{
+  "state": "pending_manual_reconciliation_on_failure",
+  "campaign": "PF-04",
+  "target": "facebook",
+  "manifest_path": "picturefix/campaigns/PF-04.json",
+  "media_sha256": "fd7b087d7c0927e49fcd7765041bb9387e4334f913184f5e420f06af565bdf08",
+  "scheduled_utc": "2026-12-09T11:15:00Z",
+  "channel_id": "6aedfe89e29c69a17183fbc0",
+  "github_run_id": "46445028265",
+  "media_commit": "49c71ff273bebaa7d924a74136a7aad4110b8031"
+}
