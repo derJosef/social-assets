@@ -1,5 +1,5 @@
 {
-  "state": "created_requires_independent_check",
+  "state": "verified_prescheduled_draft_not_queued_with_image",
   "campaign": "PF-04",
   "target": "pinterest",
   "manifest_path": "picturefix/campaigns/PF-04.json",
@@ -8,5 +8,9 @@
   "channel_id": "6aee0027e29c69a171840e38",
   "github_run_id": "46445028265",
   "media_commit": "49c71ff273bebaa7d924a74136a7aad4110b8031",
-  "buffer_post_id": "6b0d8f687790e89b7649cf67"
+  "buffer_post_id": "6b0d8f687790e89b7649cf67",
+  "buffer_status": "draft",
+  "buffer_due_at": "2026-12-09T09:30:00Z",
+  "buffer_asset_url": "https://raw.githubusercontent.com/derJosef/social-assets/49c71ff273bebaa7d924a74136a7aad4110b8031/media/images/PictureFix_PF04_Pinterest_1000x1500.png",
+  "verified_at_utc": "2026-11-30T14:59:54.700442+00:00"
 }
