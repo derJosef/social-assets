@@ -116,6 +116,13 @@ class CampaignTests(unittest.TestCase):
             with self.subTest(key=key), self.assertRaises(p.CampaignBlocked):
                 p.authenticate_push({**self.env, key: value})
 
+    def test_full_disclosure_is_accepted_in_alt_text(self):
+        alt = f"Eine historische Person tritt aus einem Papierfoto. {DISCLOSURE}"
+        self.manifest["posts"]["pinterest"]["alt_text"] = alt
+        self._write()
+        _, items = p.load_campaign(self.campaign_path, COMMIT, now=CLOCK, root=self.root)
+        self.assertEqual(items[-1]["assets"][0]["image"]["metadata"]["altText"], alt)
+
     def test_only_one_added_manifest_two_images_one_qa_allowed(self):
         files = [self.campaign_path, *[v["path"] for v in self.images.values()],
                  "picturefix/quality/PF-04.json"]
