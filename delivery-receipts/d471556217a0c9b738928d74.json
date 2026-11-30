@@ -1,0 +1,11 @@
+{
+  "state": "pending_manual_reconciliation_on_failure",
+  "campaign": "PF-04",
+  "target": "pinterest",
+  "manifest_path": "picturefix/campaigns/PF-04.json",
+  "media_sha256": "43d9214781aee22d0d4d5e067d21c705d7162c289d7cf8cc28841a8b06885288",
+  "scheduled_utc": "2026-12-09T09:30:00Z",
+  "channel_id": "6aee0027e29c69a171840e38",
+  "github_run_id": "46445028265",
+  "media_commit": "49c71ff273bebaa7d924a74136a7aad4110b8031"
+}
