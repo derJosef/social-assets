@@ -1,0 +1,34 @@
+{
+  "campaign_id": "PF-04",
+  "real_picturefix_logo_blob_sha1": "0cd926e6631209dd4e5c8029dfb72c29bbf89ea8",
+  "historical_scene_pops_out": true,
+  "period_accurate_faces_and_clothing": true,
+  "ai_ad_illustration_not_a_restoration": true,
+  "artwork_sha256": {
+    "facebook_instagram": "fd7b087d7c0927e49fcd7765041bb9387e4334f913184f5e420f06af565bdf08",
+    "pinterest": "43d9214781aee22d0d4d5e067d21c705d7162c289d7cf8cc28841a8b06885288"
+  },
+  "reviewed_on": "2026-11-30",
+  "logo_source_sha256": "2e6d8aa42ab1adac4c36007b479508886e5d636622805cd25ca380e3ba452296",
+  "style_reference": {
+    "url": "https://github.com/derJosef/social-assets/pull/73",
+    "sha256": "5b4b189d7a82d6f6610f146444514f8da9955f44651cc5f56d86048c364df792"
+  },
+  "visual_review": {
+    "generator": "OpenAI ImageGen, tatsächliche Stilreferenz als Bildeingabe",
+    "facebook_instagram": "1950er: Wollcardigan, zeittypische Wellenfrisur, schlichter Kragen und Kerzenbaum. Ein Arm überlappt die sichtbare Papierkante und wirft Schatten auf den Stoff. Logo separat montiert.",
+    "pinterest": "1950er: Wollstrick, Seitenscheitel, Glasornamente, Kerzen und Röhrenradio. Die Hand hält dieselbe Kugel vor dem Papier, Kantenüberdeckung und Schatten machen den Übergang sichtbar. Logo separat montiert.",
+    "reviewed_source_sha256": {
+      "facebook_instagram": "d3da0bf0ec43776ab4f96c955f374a81bdb7204f7a5d0ce92ceb347c7af1a81e",
+      "pinterest": "d9d45112c8fe8337b7de5a272a9ba6afd5db88e68935af44f9bc00a24c6f4b45"
+    }
+  },
+  "posting_times": {
+    "as_of": "2026-11-30",
+    "timezone": "Europe/Berlin",
+    "account_data": "Für PictureFix lag keine vergleichbare Leistungsstichprobe vor. Der Runner prüft den tatsächlichen Beitragsbestand vor dem Anlegen.",
+    "facebook": "12:15 MEZ Mittwoch. Sprout Social ermittelte 12–20 Uhr anhand von Engagement-Daten (27.11.2025–27.02.2026), Buffer beobachtete in Veröffentlichungen 2024–2025 einen Vormittagsschwerpunkt. Hier als Test für das frühe Mittagsfenster gewählt.",
+    "instagram": "18:20 MEZ Mittwoch. Sprout Social 12–21 Uhr, Buffer 18–21 Uhr unter der Woche. Die Resultate gelten nicht speziell für deutsche Fotorestaurierung.",
+    "pinterest": "10:30 MEZ Mittwoch. Sprout Social findet 8–13 Uhr. Dash Social findet mittwochs die 10-Uhr- und 22-Uhr-Fenster auf Basis von Pinterest-Beiträgen vom 01.06.2025 bis 31.05.2026. Das Vormittagsfenster überschneidet sich."
+  }
+}

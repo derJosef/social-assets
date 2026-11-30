@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "campaign_id": "PF-04",
+  "brand": "picturefix",
+  "topic_key": "advent-weihnachtsfoto-original-scan-kopie-2026",
+  "topic": "Im Advent ein altes Weihnachtsfoto teilen und das Original schonen. Ein unveränderter Scan bleibt die Vorlage für Kopien und Bearbeitungen.",
+  "sources": [
+    {
+      "title": "LWL-Archiv für Alltagskultur: Weihnachten in westfälischen Familienfotoalben",
+      "url": "https://www.alltagskultur.lwl.org/de/blog/weihnachten-in-baeuerlich-laendlichen-familienfotoalben-aus-westfalen/",
+      "accessed_at": "2026-11-30"
+    },
+    {
+      "title": "Landesfilmsammlung Baden-Württemberg: Weihnachten im Kreis der Familie",
+      "url": "https://www.landesfilmsammlung-bw.de/onlinerecherche_23/video/?anr=LFS008158",
+      "accessed_at": "2026-11-30"
+    },
+    {
+      "title": "US National Archives: Familienpapiere und Fotos digitalisieren",
+      "url": "https://www.archives.gov/preservation/family-archives/digitizing",
+      "accessed_at": "2026-11-30"
+    },
+    {
+      "title": "US National Archives: Familienfotos pfleglich behandeln",
+      "url": "https://www.archives.gov/publications/prologue/2015/fall/handling-photos.html",
+      "accessed_at": "2026-11-30"
+    },
+    {
+      "title": "Buffer: State of Social Media Engagement 2026, 52 Millionen Beiträge",
+      "url": "https://buffer.com/resources/state-of-social-media-engagement-2026/",
+      "accessed_at": "2026-11-30"
+    },
+    {
+      "title": "Sprout Social: Plattformbezogene Postingzeiten 2026",
+      "url": "https://sproutsocial.com/insights/best-times-to-post-on-social-media/",
+      "accessed_at": "2026-11-30"
+    },
+    {
+      "title": "Dash Social: Pinterest-Auswertung mit 1,6 Millionen Beiträgen",
+      "url": "https://www.dashsocial.com/blog/best-time-to-post-on-pinterest",
+      "accessed_at": "2026-11-30"
+    }
+  ],
+  "logo_git_blob_sha1": "0cd926e6631209dd4e5c8029dfb72c29bbf89ea8",
+  "creative_qa": "picturefix/quality/PF-04.json",
+  "posts": {
+    "facebook": {
+      "text": "Lametta, echte Kerzen und die gute Strickjacke: Auf alten Weihnachtsfotos fallen oft zuerst die kleinen Dinge auf.\n\nWenn du im Advent ein solches Foto mit der Familie teilen möchtest, digitalisiere den Abzug einmal und verschicke die Kopie. Bewahre den ersten Scan unverändert auf. Wenn du später Kratzer oder verblasste Stellen digital bearbeiten möchtest, hast du immer noch eine unveränderte Vorlage.\n\nWelches Detail verrät dir auf euren Fotos, aus welcher Zeit sie stammen?\n\nhttps://picturefix.de\n\nKI-generierte Werbeillustration – kein tatsächliches Restaurierungsergebnis.",
+      "alt_text": "Eine Frau im Strickcardigan lehnt sich aus einem sepiafarbenen Papierfoto. Ihr Unterarm liegt vor der gezackten Fotokante auf dem Stoff. Im Foto steht ein geschmückter Weihnachtsbaum. KI-generierte Werbeillustration – kein tatsächliches Restaurierungsergebnis.",
+      "image_path": "media/images/PictureFix_PF04_Facebook_Instagram_1080x1350.png",
+      "image_sha256": "fd7b087d7c0927e49fcd7765041bb9387e4334f913184f5e420f06af565bdf08",
+      "due_at_utc": "2026-12-09T11:15:00Z",
+      "due_at_local": "2026-12-09T12:15:00+01:00"
+    },
+    "instagram": {
+      "text": "Ein Weihnachtsfoto, drei Schritte für den Advent:\n\n1. Den Abzug vorsichtig an den Rändern anfassen.\n2. Einen gut lesbaren Scan anfertigen und unverändert speichern.\n3. Eine Kopie fürs Teilen oder Bearbeiten anlegen.\n\nSpeichere dir die Liste für den Moment, in dem das alte Album wieder auf dem Tisch liegt.\n\n#AlteFotos #Weihnachtsfotos #Familienalbum #PictureFix\n\nKI-generierte Werbeillustration – kein tatsächliches Restaurierungsergebnis.",
+      "alt_text": "Eine Frau im Strickcardigan lehnt sich aus einem sepiafarbenen Papierfoto. Ihr Unterarm liegt vor der gezackten Fotokante auf dem Stoff. Im Foto steht ein geschmückter Weihnachtsbaum. KI-generierte Werbeillustration – kein tatsächliches Restaurierungsergebnis.",
+      "image_path": "media/images/PictureFix_PF04_Facebook_Instagram_1080x1350.png",
+      "image_sha256": "fd7b087d7c0927e49fcd7765041bb9387e4334f913184f5e420f06af565bdf08",
+      "due_at_utc": "2026-12-09T17:20:00Z",
+      "due_at_local": "2026-12-09T18:20:00+01:00"
+    },
+    "pinterest": {
+      "text": "Alte Weihnachtsfotos digitalisieren: Nimm dir im Advent einen Abzug vor. Nutze eine ausreichend große Scanfläche und lass fest eingeklebte Fotos im Album. Hebe das Original und den unveränderten Scan auf. Teile eine eigene Kopie mit deiner Familie. Merke dir diese Checkliste für dein Fotoalbum.\n\nKI-generierte Werbeillustration – kein tatsächliches Restaurierungsergebnis.",
+      "alt_text": "Ein Mann im Wollcardigan reicht mit einer silbernen Christbaumkugel in der Hand über die gezackte Kante eines alten Papierabzugs. Im Foto sind ein Baum mit Kerzen und ein Röhrenradio zu sehen. KI-generierte Werbeillustration – kein tatsächliches Restaurierungsergebnis.",
+      "image_path": "media/images/PictureFix_PF04_Pinterest_1000x1500.png",
+      "image_sha256": "43d9214781aee22d0d4d5e067d21c705d7162c289d7cf8cc28841a8b06885288",
+      "due_at_utc": "2026-12-09T09:30:00Z",
+      "due_at_local": "2026-12-09T10:30:00+01:00",
+      "pinterest_title": "Alte Weihnachtsfotos digitalisieren und sicher teilen",
+      "pinterest_url": "https://picturefix.de"
+    }
+  }
+}
